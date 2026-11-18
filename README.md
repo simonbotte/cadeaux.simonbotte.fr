@@ -106,3 +106,11 @@ Ajouts du 11 novembre 2026, avec les prix relevés chez Norbert Bottier et sur l
 | Panorama de Marvel — LEGO Marvel 67006 | 99,99 € | [LEGO](https://www.lego.com/fr-fr/product/the-marvel-skyline-67006) |
 
 Le chausse-pied rejoint « Accessoires ». Malgré l’adresse de la page, il n’existe plus en 16 cm : le marchand le propose en 25 cm (15,00 €), 40 cm (20,00 €) et 54 cm (25,00 €). La longueur retenue est le 25 cm, et le lien ouvre directement cette déclinaison. Le set LEGO rejoint « Petits plaisirs » ; il est en précommande, avec une expédition annoncée à partir du 1er janvier 2027. Les paramètres d’affiliation de l’URL LEGO d’origine ont été retirés.
+
+Ajout du 18 novembre 2026 dans « Petits plaisirs », avec le prix de départ relevé sur la boutique Wynwood Walls :
+
+| Cadeau | Prix relevé | Source |
+| --- | --- | --- |
+| Surprise de la collection Wynwood Walls x GTA VI | À partir de 9,95 $ US (tapis de souris) | [Wynwood Walls](https://shop.thewynwoodwalls.com/collections/gtavi) |
+
+Le lien ouvre la collection entière : aucun article ni artiste n’est imposé. Les prix vont de 9,95 $ US (tapis de souris) à 335 $ US (coffret d’artiste) et restent en dollars américains, la devise affichée par le marchand. Les articles sont en précommande, avec une expédition annoncée sous 6 à 8 semaines depuis Miami ; les droits de douane sont inclus pour les commandes internationales éligibles.

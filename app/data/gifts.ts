@@ -19,7 +19,7 @@ export interface GiftCategory {
 }
 
 // Prices in EUR unless priceCurrency is specified, checked on the linked merchant pages. Date of the latest price check.
-export const pricesCheckedAt = "2026-11-11";
+export const pricesCheckedAt = "2026-11-18";
 
 export const categories: GiftCategory[] = [
     {
@@ -168,6 +168,18 @@ export const categories: GiftCategory[] = [
                 imageRounded: true,
                 link: "https://store.rockstargames.com/fr/grand-theft-auto-vi-collection",
                 price: 4.99,
+                priceFrom: true,
+            },
+            {
+                title: "Une surprise de la collection Wynwood Walls x GTA VI",
+                description: "Quelque chose de la collection GTA VI de Wynwood Walls, le musée de street art de Miami. Des artistes y revisitent Vice City sur des t-shirts, des sweats, des casquettes, des mugs, des puzzles ou des jeux de cartes. Je te laisse choisir l’artiste et la surprise ! Les articles sont en précommande, avec une expédition annoncée sous 6 à 8 semaines depuis Miami.",
+                image: "/img/gift/wynwood-walls-gta-vi-collection.jpg",
+                imageAlt: "Articles de la collection Wynwood Walls x GTA VI illustrés par Tristan Eaton : t-shirt noir, gourde, carnet, flasque, trousses et tapis de souris aux couleurs de Vice City",
+                imageWidth: 1000,
+                imageHeight: 1000,
+                link: "https://shop.thewynwoodwalls.com/collections/gtavi",
+                price: 9.95,
+                priceCurrency: "USD",
                 priceFrom: true,
             },
             {
