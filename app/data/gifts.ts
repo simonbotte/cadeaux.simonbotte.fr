@@ -193,6 +193,16 @@ export const categories: GiftCategory[] = [
                 price: 79.99,
             },
             {
+                title: "Manette Xbox Nano",
+                description: "Une manette sans fil compacte et rechargeable, pratique pour jouer en déplacement. Compatible avec les Xbox Series X|S, Xbox One, les PC Windows, Android et iOS. Le câble USB-C pour la recharge est vendu séparément.",
+                image: "https://m.media-amazon.com/images/I/616Kfwq7vTL._AC_SL600_.jpg",
+                imageAlt: "Manette Xbox Nano blanche",
+                imageWidth: 600,
+                imageHeight: 600,
+                link: "https://www.amazon.fr/dp/B0HLPY89P5",
+                price: 49.99,
+            },
+            {
                 title: "Petites plantes adorables — LEGO Botanicals 10371",
                 description: "Une menthe poivrée et une camomille à construire, dans deux pots souriants avec un livre et une tasse de thé. Un petit duo plein de bonne humeur à exposer.",
                 image: "/img/gift/lego-petites-plantes-adorables-10371.jpg",
