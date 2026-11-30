@@ -19,7 +19,7 @@ export interface GiftCategory {
 }
 
 // Prices in EUR unless priceCurrency is specified, checked on the linked merchant pages. Date of the latest price check.
-export const pricesCheckedAt = "2026-11-18";
+export const pricesCheckedAt = "2026-11-29";
 
 export const categories: GiftCategory[] = [
     {
@@ -27,15 +27,15 @@ export const categories: GiftCategory[] = [
         name: "Accessoires",
         items: [
             {
-                title: "Portefeuille Ridge MagSafe — noir mat",
-                description: "Le portefeuille Ridge pour MagSafe, en noir mat. Un essentiel pour le quotidien.",
-                image: "/img/gift/ridge-magsafe-noir.jpg",
-                imageAlt: "Portefeuille Ridge noir mat avec fixation MagSafe",
+                title: "Portefeuille Ridge — noir mat",
+                description: "Le portefeuille Ridge en noir mat, avec sa sangle à billets. Un essentiel pour le quotidien.",
+                image: "/img/gift/ridge-noir.jpg",
+                imageAlt: "Portefeuille Ridge noir mat",
                 imageWidth: 1000,
                 imageHeight: 1000,
                 imageRounded: true,
-                link: "https://eu.ridge.com/fr-fr/products/ridge-wallet-for-magsafe-matte-black?variant=55268711367032",
-                price: 149,
+                link: "https://eu.ridge.com/fr-fr/products/matte-black?variant=55268713922936",
+                price: 75,
             },
             {
                 title: "Boucle Sport Nike — gris asphalte, 46 mm",
