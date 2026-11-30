@@ -39,7 +39,7 @@ Les prix sont enregistrés dans `app/data/gifts.ts`, avec la date du dernier rel
 
 | Cadeau | Prix relevé | Source |
 | --- | --- | --- |
-| Portefeuille Ridge MagSafe noir mat | 149,00 € | [Ridge EU](https://eu.ridge.com/fr-fr/products/ridge-wallet-for-magsafe-matte-black?variant=55268711367032) |
+| Portefeuille Ridge noir mat, sangle à billets | 75,00 € | [Ridge EU](https://eu.ridge.com/fr-fr/products/matte-black?variant=55268713922936) |
 | Boucle Sport Nike gris asphalte, 46 mm | 49,00 € | [Apple](https://www.apple.com/fr/shop/product/mkuy4zm/a/boucle-sport-nike-gris-asphalte-46-mm) |
 | Sweat à capuche oversize vert foncé, L | 39,90 € | [Uniqlo](https://www.uniqlo.com/fr/fr/products/E471808-000/00?colorDisplayCode=59&sizeDisplayCode=005) |
 | T-shirt Boxy bleu ou blanc, L | 14,90 € chacun | [Uniqlo](https://www.uniqlo.com/fr/fr/products/E487962-000/00?colorDisplayCode=67&sizeDisplayCode=005) |
@@ -48,6 +48,8 @@ Les prix sont enregistrés dans `app/data/gifts.ts`, avec la date du dernier rel
 | Joy-Con 2 bleu et jaune clair | 79,99 € | [E.Leclerc](https://www.e.leclerc/fp/paire-de-manettes-joy-con-2-gauche-bleu-droite-jaune-clair-nintendo-switch-2-nintendo-switch-2-0045496321857) |
 | LEGO Botanicals 10371 | 19,99 € | [LEGO](https://www.lego.com/fr-fr/product/cozy-plants-10371) |
 | Plat airfryer Pyrex 1,5 L avec poignée | 15,90 € | [Pyrex](https://www.pyrex.fr/products/plat-airfryer-en-verre-avec-poignee-amovible?variant=57073354342773) |
+
+Le 29 novembre 2026, le portefeuille Ridge MagSafe (149,00 €) a été remplacé par la version sans MagSafe, avec sangle à billets ; son prix a été relevé ce jour-là.
 
 Ajouts du 14 octobre 2026, avec les prix relevés à la Fnac et chez Cultura :
 
